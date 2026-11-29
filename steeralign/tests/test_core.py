@@ -18,6 +18,9 @@ def _s():
 def steerallign_new():
     return steeralign.SteerAlign(2.0)
 
+def steerallign_new_bad():
+    return steeralign.SteerAlign(0.0)
+
 CASES = [
     ("delta", lambda: abs(_s().delta(0.0, 1.0) - 1.0) < 1e-9),
     ("wrap", lambda: abs(_s().delta(3.0, -3.0)) < 0.3),
